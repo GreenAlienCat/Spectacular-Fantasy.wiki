@@ -1,5 +1,3 @@
-# The rules.
-
 1. No cheating of any type, obviously.
 2. Keep it in rp, what happens in the server stays in the server.
 3. Use a rp skin that fits your character's gender and origins race.
