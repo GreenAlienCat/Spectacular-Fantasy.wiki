@@ -1,5 +1,1 @@
-Any bugs that are mass reported will be addressed here.
-
-## Random chunks cut out, cave textures floating around in the overworld, and crashing shortly after joining
-
-How to fix: uninstall any sodium forge ports you have installed.
+Go [here](https://github.com/GoldieTheNerd/Spectacular-Fantasy/issues) to report bugs and issues you find, as well as leave a comment on your own or another post you find reporting an issue if you know the fix, please!
