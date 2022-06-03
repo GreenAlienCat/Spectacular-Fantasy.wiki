@@ -1,4 +1,6 @@
-# In short. No, they're not viruses. But they do some sketchy things that may turn some people away.
+# Are they viruses?
+
+In short. No, they're not viruses. But they do some sketchy things that may turn some people away.
 
 1. Advertising programs based off of what games you're playing.
 2. Runs Overwolf in the background whenever you open the CurseForge client.
@@ -6,13 +8,13 @@
 
 Most these features can be disabled except one tab in the data usage.
 
-## How to disable advertisements:
+## How to disable advertisements
 
 1. Open Overwolf.
 2. Click the gear icon near the top right corner.
 3. Navigate to the Notifcations and tab and disable "Allow app recommendations".
 
-## How to disable Overwold from running in the background:
+## How to disable Overwolf from running in the background
 
 1. Open Overwolf.
 2. Click the gear icon near the top right corner.
@@ -24,7 +26,7 @@ Most these features can be disabled except one tab in the data usage.
 
 **CurseForge client has to be closed for overwolf to be closed**
 
-## How to _**some**_ disable data usage:
+## How to disable _**some**_ data usage
 
 1. Open Overwolf.
 2. Click the gear icon near the top right corner.
