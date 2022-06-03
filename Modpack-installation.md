@@ -1,4 +1,4 @@
-# Here you can find a profile for the modpack as well a text tutorial on installation!
+# How to install.
 
 Step 1. Install the zip file. [Spectacular Fantasy-v1.zip](https://github.com/GoldieTheNerd/Spectacular-Fantasy/files/8831907/Spectacular.Fantasy-v1.zip)
 
