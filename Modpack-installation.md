@@ -6,4 +6,6 @@ Step 3. In the CurseForge Minecraft menu click "Create Custom Profile"
 
 Step 4. In the profile creation menu click the underlined "import" and navigate to the installed zip file.
 
+Make sure the mods are always updated to their newest versions and you're on the recommended version of 1.16.5 forge.
+
 After that the modpack should install. Enjoy!
