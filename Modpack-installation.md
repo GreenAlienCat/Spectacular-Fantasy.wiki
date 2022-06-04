@@ -1,4 +1,4 @@
-Step 1. Install the zip file. [Spectacular Fantasy-v1.zip](https://github.com/GoldieTheNerd/Spectacular-Fantasy/files/8831907/Spectacular.Fantasy-v1.zip)
+Step 1. Install the zip file.  [Spectacular Fantasy-v1.zip](https://github.com/GoldieTheNerd/Spectacular-Fantasy/files/8837485/Spectacular.Fantasy-v1.zip)
 
 Step 2. Install the CurseForge client which can be installed [here](https://download.curseforge.com/) as well as any concerns you may have on the CurseForge client being safe read [here](https://github.com/GoldieTheNerd/Spectacular-Fantasy/wiki/Is-CurseForge-client-or-Overwolf-safe-to-install%3F) 
 
